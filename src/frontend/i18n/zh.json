@@ -1,0 +1,75 @@
+{
+  "main": {
+    "subtitle": "轻量级 ISO 磁盘镜像编辑工具",
+    "dropHint": "拖拽 ISO 到此处，或点击选择文件开始编辑",
+    "validating": "校验并加载目录…",
+    "xorrisoRequired": "本工具依赖 xorriso 命令，请先安装后使用",
+    "xorrisoInstall": {
+      "title": "安装 xorriso",
+      "darwin": "macOS: 使用 Homebrew 安装 — brew install xorriso",
+      "linux": "Linux: 使用包管理器安装，例如 — Ubuntu/Debian: sudo apt install xorriso；Fedora: sudo dnf install xorriso",
+      "win32": "Windows: 使用 MSYS2 安装 — pacman -S xorriso",
+      "other": "请访问 https://www.gnu.org/software/xorriso/ 查看安装说明"
+    }
+  },
+  "toolbar": {
+    "save": "保存",
+    "import": "导入",
+    "newFolder": "新建文件夹",
+    "backToMain": "回到主界面",
+    "undo": "撤销",
+    "redo": "重做"
+  },
+  "directory": {
+    "root": "根目录",
+    "rootWithPath": "根目录 / {{path}}",
+    "back": "返回",
+    "forward": "前进",
+    "loading": "加载目录中…",
+    "fileName": "文件名",
+    "size": "大小",
+    "newFolder": "新建文件夹",
+    "rename": "重命名",
+    "delete": "删除",
+    "export": "导出",
+    "exportFileOnly": "导出（仅支持文件）"
+  },
+  "dialog": {
+    "newFolderTitle": "新建文件夹",
+    "folderNameLabel": "文件夹名称",
+    "invalidChars": "不能包含 \\ / : * ? \" < > |",
+    "cancel": "取消",
+    "confirm": "确定"
+  },
+  "deleteConfirm": {
+    "title": "确认删除",
+    "message": "确定要删除 {{name}} 吗？",
+    "cancel": "取消",
+    "confirm": "删除"
+  },
+  "saving": "正在保存…",
+  "messages": {
+    "selectIsoViaButton": "请通过「选择文件」按钮选择 ISO 文件以获取路径",
+    "selectIsoFile": "请选择 .iso 文件",
+    "validIso": "有效的 ISO 文件",
+    "getDirectoryUnavailable": "getDirectory 不可用，请重新构建后启动",
+    "loadDirFailed": "加载目录失败",
+    "dirDataError": "目录数据格式错误",
+    "savedTo": "已保存到 {{path}}",
+    "saveFailed": "保存失败",
+    "exportedTo": "已导出到 {{path}}",
+    "exportFailed": "导出失败",
+    "importDuplicate": "存在同名文件，无法导入: {{names}}",
+    "folderNameInvalid": "文件夹名称不能包含 \\ / : * ? \" < > |",
+    "nameInvalid": "名称不能包含 \\ / : * ? \" < > |"
+  },
+  "lang": {
+    "zh": "中文",
+    "en": "English",
+    "ariaLabel": "选择语言"
+  },
+  "theme": {
+    "dark": "浅色模式",
+    "light": "深色模式"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "iso-editor",
+  "version": "0.0.1",
+  "description": "simple and free iso editor",
+  "type": "module",
+  "main": "src/backend/main.js",
+  "scripts": {
+    "build": "vite build",
+    "start": "electron .",
+    "dist": "npm run build && electron-builder",
+    "dist:mac": "npm run build && electron-builder --mac",
+    "dist:win": "npm run build && electron-builder --win",
+    "dist:linux": "npm run build && electron-builder --linux",
+    "test": "echo \"Info: no test specified\" && exit 1"
+  },
+  "build": {
+    "appId": "com.echoechoin.iso-editor",
+    "productName": "ISO Editor",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "src/**/*",
+      "package.json"
+    ],
+    "mac": {
+      "icon": "src/assets/iso-editor.png",
+      "category": "public.app-category.utilities"
+    },
+    "win": {
+      "icon": "src/assets/iso-editor.png"
+    },
+    "linux": {
+      "icon": "src/assets/iso-editor.png"
+    }
+  },
+  "author": "echoechoin",
+  "license": "GPL-3.0-or-later",
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.0",
+    "@mui/icons-material": "^6.3.1",
+    "@mui/material": "^6.3.1",
+    "i18next": "^25.8.14",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-i18next": "^16.5.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "^40.6.1",
+    "electron-builder": "^25.1.8",
+    "vite": "^6.0.3"
+  }
+}

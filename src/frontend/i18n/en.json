@@ -1,0 +1,75 @@
+{
+  "main": {
+    "subtitle": "A lightweight ISO disk image editor",
+    "dropHint": "Drag ISO here or click to select file",
+    "validating": "Validating and loading directory…",
+    "xorrisoRequired": "This tool requires xorriso. Please install it first.",
+    "xorrisoInstall": {
+      "title": "Install xorriso",
+      "darwin": "macOS: brew install xorriso",
+      "linux": "Linux: Ubuntu/Debian — sudo apt install xorriso; Fedora — sudo dnf install xorriso",
+      "win32": "Windows: Install via MSYS2 — pacman -S xorriso",
+      "other": "Visit https://www.gnu.org/software/xorriso/ for installation instructions"
+    }
+  },
+  "toolbar": {
+    "save": "Save",
+    "import": "Import",
+    "newFolder": "New Folder",
+    "backToMain": "Back to Main",
+    "undo": "Undo",
+    "redo": "Redo"
+  },
+  "directory": {
+    "root": "Root",
+    "rootWithPath": "Root / {{path}}",
+    "back": "Back",
+    "forward": "Forward",
+    "loading": "Loading directory…",
+    "fileName": "File Name",
+    "size": "Size",
+    "newFolder": "New Folder",
+    "rename": "Rename",
+    "delete": "Delete",
+    "export": "Export",
+    "exportFileOnly": "Export (files only)"
+  },
+  "dialog": {
+    "newFolderTitle": "New Folder",
+    "folderNameLabel": "Folder Name",
+    "invalidChars": "Cannot contain \\ / : * ? \" < > |",
+    "cancel": "Cancel",
+    "confirm": "OK"
+  },
+  "deleteConfirm": {
+    "title": "Confirm Delete",
+    "message": "Are you sure you want to delete {{name}}?",
+    "cancel": "Cancel",
+    "confirm": "Delete"
+  },
+  "saving": "Saving…",
+  "messages": {
+    "selectIsoViaButton": "Please use \"Select File\" button to choose ISO file",
+    "selectIsoFile": "Please select a .iso file",
+    "validIso": "Valid ISO file",
+    "getDirectoryUnavailable": "getDirectory unavailable, please rebuild",
+    "loadDirFailed": "Failed to load directory",
+    "dirDataError": "Invalid directory data format",
+    "savedTo": "Saved to {{path}}",
+    "saveFailed": "Save failed",
+    "exportedTo": "Exported to {{path}}",
+    "exportFailed": "Export failed",
+    "importDuplicate": "Duplicate file names, cannot import: {{names}}",
+    "folderNameInvalid": "Folder name cannot contain \\ / : * ? \" < > |",
+    "nameInvalid": "Name cannot contain \\ / : * ? \" < > |"
+  },
+  "lang": {
+    "zh": "中文",
+    "en": "English",
+    "ariaLabel": "Language"
+  },
+  "theme": {
+    "dark": "Light mode",
+    "light": "Dark mode"
+  }
+}
